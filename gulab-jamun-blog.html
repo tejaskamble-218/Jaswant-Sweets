@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="author" content="Jaswant Sweets">
+    <meta name="keywords" content="Gulab Jamun, Kolhapur sweets, traditional Indian sweets, Jaswant Sweets, best Gulab Jamun in Kolhapur">
+    <meta name="description" content="Discover the secret behind Jaswant Sweets' famous Gulab Jamun - the perfect blend of texture, flavor and traditional recipe that makes it Kolhapur's favorite">
+    <title>The Secret Behind Our Perfect Gulab Jamun | Jaswant Sweets Kolhapur</title>
+    <link href="https://fonts.googleapis.com/css?family=Cormorant+Garamond:300i,400,400i,500,500i,600,600i,700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
+    <style>
+        :root {
+            --primary-color: #d4af37; /* Gold */
+            --secondary-color: #8b0000; /* Deep red */
+            --text-color: #333;
+            --light-bg: #f9f5f0;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-color);
+            line-height: 1.8;
+            background-color: #fff;
+        }
+        
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand img {
+            height: 60px;
+            transition: transform 0.3s ease;
+        }
+        
+        .navbar-brand:hover img {
+            transform: scale(1.05);
+        }
+        
+        .nav-link {
+            color: var(--text-color) !important;
+            font-weight: 500;
+            padding: 8px 15px !important;
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--primary-color);
+            bottom: 0;
+            left: 0;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .blog-hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/blog/gulab_jamun.jpg');
+    background-size: contain; /* Changed from cover to contain */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #f5f5f5; /* Fallback color */
+    height: 60vh;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+/* For larger screens where contain might leave empty space */
+@media (min-width: 992px) {
+    .blog-hero {
+        background-size: cover; /* Switch to cover on larger screens */
+        background-attachment: fixed; /* Optional parallax effect */
+    }
+}
+
+/* Ensure content stays centered and readable */
+.blog-hero .container {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.4); /* Slightly darker overlay for better text contrast */
+    border-radius: 5px;
+}
+        
+        .blog-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        
+        .blog-content {
+            max-width: 900px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+        }
+        
+        .blog-meta {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            color: #666;
+        }
+        
+        .blog-date {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+        
+        .blog-author {
+            margin-left: 20px;
+            font-style: italic;
+        }
+        
+        .blog-image {
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .blog-image img {
+            max-width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .blog-image figcaption {
+            margin-top: 10px;
+            font-style: italic;
+            color: #666;
+        }
+        
+        h2, h3 {
+            color: var(--secondary-color);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .highlight-box {
+            background-color: var(--light-bg);
+            border-left: 4px solid var(--primary-color);
+            padding: 25px;
+            margin: 40px 0;
+        }
+        
+        .recipe-steps {
+            counter-reset: step-counter;
+            margin: 40px 0;
+        }
+        
+        .recipe-step {
+            position: relative;
+            padding-left: 60px;
+            margin-bottom: 30px;
+        }
+        
+        .recipe-step:before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .ingredients-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .ingredients-list li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #ddd;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .ingredients-list li:before {
+            content: "\f00c";
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            color: var(--primary-color);
+            position: absolute;
+            left: 0;
+        }
+        
+        .social-share {
+            display: flex;
+            justify-content: center;
+            margin: 50px 0;
+        }
+        
+        .social-share a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: #f5f5f5;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin: 0 10px;
+            color: var(--text-color);
+            transition: all 0.3s ease;
+        }
+        
+        .social-share a:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .related-posts {
+            background-color: var(--light-bg);
+            padding: 60px 0;
+            margin-top: 50px;
+        }
+        
+        .related-post-card {
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+            margin-bottom: 30px;
+        }
+        
+        .related-post-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .related-post-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .related-post-content {
+            padding: 20px;
+        }
+        
+        .related-post-title {
+            color: var(--secondary-color);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .related-post-excerpt {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        
+        .read-more {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            border-bottom: 1px solid var(--primary-color);
+            padding-bottom: 3px;
+            transition: all 0.3s ease;
+        }
+        
+        .read-more:hover {
+            color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        footer {
+            background: linear-gradient(to right, #e87b06, #1a1a1a);
+            padding: 50px 0 20px;
+            color: white;
+        }
+        
+        footer h5 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        footer p {
+            color: #bbb;
+            font-size: 15px;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        @media (max-width: 768px) {
+            .blog-hero {
+                height: 50vh;
+            }
+            
+            .blog-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .blog-content {
+                padding: 0 15px;
+            }
+            
+            .blog-meta {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .blog-author {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>The Secret Behind Our Perfect Gulab Jamun</h1>
+            <p class="lead">Discover why Jaswant Sweets' Gulab Jamun has been Kolhapur's favorite for generations</p>
+        </div>
+    </section>
+
+    <!-- Blog Content Section -->
+    <article class="blog-content">
+        <div class="blog-meta">
+            <span class="blog-date">April 21, 2025</span>
+            <!-- <span class="blog-author">By Chef Rajesh Jaswant</span> -->
+        </div>
+        
+        <p>At Jaswant Sweets, our Gulab Jamun isn't just a sweet - it's a legacy. For over four decades, we've perfected the art of creating Gulab Jamun that melts in your mouth, with a texture so soft and a flavor so rich that it has become synonymous with celebrations in Kolhapur.</p>
+<!--         
+        <div class="blog-image">
+            <img src="img/blog/gulab_jamun.jpg"alt="Jaswant Sweets' Gulab Jamun close-up">
+            <figcaption>Our signature Gulab Jamun - golden brown, perfectly soaked, and irresistibly soft</figcaption>
+        </div>
+         -->
+        <h2>The Jaswant Family Recipe</h2>
+        <p>What makes our Gulab Jamun special is the carefully guarded family recipe passed down through three generations. Unlike many commercial versions, we still prepare ours the traditional way:</p>
+        
+        <div class="highlight-box">
+            <p>"The secret lies in the perfect balance between khoya (milk solids) and flour, the temperature of the ghee for frying, and the patience to let the sugar syrup penetrate every pore of the jamun." - Late Shri Jaswant Rao, Founder</p>
+        </div>
+        
+        <h3>Key Ingredients That Make The Difference</h3>
+        <ul class="ingredients-list">
+            <li><strong>Homemade Khoya:</strong> Prepared daily from pure, full-fat milk simmered for hours to perfection</li>
+            <li><strong>Special Wheat Flour Blend:</strong> Our proprietary mix that gives the ideal texture</li>
+            <li><strong>Cardamom-Infused Sugar Syrup:</strong> Made with pure cane sugar and freshly ground cardamom</li>
+            <li><strong>Pure Desi Ghee:</strong> For frying at the precise temperature</li>
+            <li><strong>Saffron Strands:</strong> Added to the syrup for that golden hue and delicate aroma</li>
+        </ul>
+        
+        <h2>The Traditional Preparation Process</h2>
+        <p>While we can't reveal all our secrets, here's a glimpse into our meticulous process:</p>
+        
+        <div class="recipe-steps">
+            <div class="recipe-step">
+                <h3>Khoya Preparation</h3>
+                <p>Fresh milk is simmered in large copper vessels for 4-5 hours until it reduces to thick, creamy khoya. This slow process develops the rich, caramelized flavors that make our Gulab Jamun distinctive.</p>
+            </div>
+            
+            <div class="recipe-step">
+                <h3>Dough Making</h3>
+                <p>The khoya is kneaded with our special flour blend and a touch of baking soda. The dough must be smooth but not overworked - a technique our chefs perfect over years of practice.</p>
+            </div>
+            
+            <div class="recipe-step">
+                <h3>Shaping & Frying</h3>
+                <p>Each jamun is shaped by hand to ensure uniform size. They're then fried in pure ghee at precisely 160°C - hot enough to cook through but gentle enough to prevent hardening.</p>
+            </div>
+            
+            <div class="recipe-step">
+                <h3>Syrup Soaking</h3>
+                <p>The fried jamuns are immediately transferred to warm (not hot) sugar syrup infused with cardamom and saffron. They soak for exactly 3 hours to achieve the perfect moisture balance.</p>
+            </div>
+        </div>
+        
+        <!-- <div class="blog-image">
+            <img src="../img/blog/gulab_jamun_prep.jpg" alt="Chef preparing Gulab Jamun at Jaswant Sweets">
+            <figcaption>Our master chef shaping Gulab Jamun balls by hand, maintaining tradition</figcaption>
+        </div>
+         -->
+        <h2>Why Our Customers Love It</h2>
+        <p>Here's what makes Jaswant Sweets' Gulab Jamun stand out:</p>
+        
+        <div class="row">
+            <div class="col-md-4">
+                <h4><i class="fas fa-check-circle text-primary"></i> Perfect Texture</h4>
+                <p>Soft enough to melt in your mouth yet firm enough to hold its shape - the hallmark of a well-made Gulab Jamun.</p>
+            </div>
+            <div class="col-md-4">
+                <h4><i class="fas fa-check-circle text-primary"></i> Balanced Sweetness</h4>
+                <p>Not overly sweet, with the natural flavors of khoya and cardamom shining through.</p>
+            </div>
+            <div class="col-md-4">
+                <h4><i class="fas fa-check-circle text-primary"></i> Consistent Quality</h4>
+                <p>Every batch meets our exacting standards, ensuring you get the same perfect taste every time.</p>
+            </div>
+        </div>
+        
+        <h2>Serving Suggestions</h2>
+        <p>While delicious on their own, our Gulab Jamun can be enjoyed in various ways:</p>
+        
+        <ul class="ingredients-list">
+            <li><strong>Warm with Vanilla Ice Cream:</strong> The classic hot-and-cold combination</li>
+            <li><strong>As Gulab Jamun Cheese Cake:</strong> Layer crushed jamuns with cream cheese</li>
+            <li><strong>With Rabdi:</strong> For an extra rich dessert experience</li>
+            <li><strong>In Milkshakes:</strong> Blended with milk for a sweet treat</li>
+        </ul>
+        
+        <div class="highlight-box">
+            <h3>Pro Tip from Our Chef</h3>
+            <p>"For best results at home, warm the Gulab Jamun in a microwave for 10-15 seconds before serving. This brings back that fresh-from-the-shop texture and aroma."</p>
+        </div>
+        
+        <div class="social-share">
+            <span>Share this article:</span>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+    </article>
+    
+    <!-- Related Posts Section -->
+    <section class="related-posts">
+        <div class="container">
+            <h2 class="text-center mb-5">You Might Also Like</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="related-post-card">
+                        <img src="img/blog/kaju_katli.jpg" alt="Kaju Katli">
+                        <div class="related-post-content">
+                            <h3 class="related-post-title">What Makes Our Kaju Katli Unique?</h3>
+                            <p class="related-post-excerpt">Discover our minimalist sugar approach that lets the natural cashew flavor shine through in every slice.</p>
+                            <a href="kaju-katli-blog.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="related-post-card">
+                        <img src="img/blog/sugar_free.jpg" alt="Sugar Free Sweets">
+                        <div class="related-post-content">
+                            <h3 class="related-post-title">Healthy Mithai? Yes!</h3>
+                            <p class="related-post-excerpt">Explore our range of diabetic-friendly sweets made with natural sweeteners that let you indulge without guilt.</p>
+                            <a href="sugar-free-blog.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="related-post-card">
+                        <img src="images/modak.jpg" alt="Modak">
+                        <div class="related-post-content">
+                            <h3 class="related-post-title">Divine Modak for Ganesh Chaturthi</h3>
+                            <p class="related-post-excerpt">Lord Ganesha's favorite sweet, made with traditional recipes passed down through generations.</p>
+                            <a href="modak-blog.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="ps-footer ps-footer--light" style="padding-bottom: 0;">
+      <div class="ps-footer__content">
+        <div class="container" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; text-align: center;">
+          <!-- Center Section -->
+          <div class="ps-footer__center" style="width: 100%;">
+            <div class="ps-site-info">
+              <a class="ps-logo" href="home.html">
+                <img src="logoJaswant.png" alt="" style="margin: 0 auto;">
+              </a>
+              <p style="margin-top: 10px;">Shop No. 32, Shahaji Law College Complex, Opp. Appa's Complex,Rajarampuri Main Road, Kolhapur.</p>
+            <p>Email: info@jaswantsweets.com</p>
+            <p>Phone: 0231-2529877</p>            </div>
+          </div>
+    
+      <!-- Bottom Social Icons -->
+      <div class="ps-footer__bottom" style="margin-top: 10px;">
+        <div class="container" style="text-align: center;">
+          <ul class="ps-list--social" style="display: inline-flex; gap: 10px; padding-left: 0; list-style: none;">
+            <li><a href="https://www.facebook.com/JaswantSweets/"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html"><i class="fa fa-google-plus"></i></a></li>
+            <li><a href="https://www.instagram.com/jaswantsweets?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/watch?v=LiPNIm00CJo"><i class="fa fa-youtube-play"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer> 
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

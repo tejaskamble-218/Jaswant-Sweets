@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="author" content="">
+    <meta name="keywords" content="Jaswant Sweets, Kolhapur Sweets, Traditional Maharashtrian Sweets, Puran Poli, Modak, Karadantu">
+    <meta name="description" content="Discover the rich tradition of Kolhapur's sweets with Jaswant Sweets. Learn about our Puran Poli, Modak, Karadantu and other authentic Maharashtrian delicacies.">
+    <title>Jaswant Sweets | Kolhapur's Traditional Sweet Shop</title>
+    <link href="https://fonts.googleapis.com/css?family=Cormorant+Garamond:300i,400,400i,500,500i,600,600i,700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
+    <style>
+        /* Custom Styles for Jaswant Sweets Blog */
+        :root {
+            --primary-color: #d4af37; /* Gold color for accents */
+            --secondary-color: #8b0000; /* Deep red for headings */
+            --text-color: #333;
+            --light-bg: #f9f5f0;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        .blog-hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/blog/hero.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+        
+        .blog-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .blog-grid {
+            padding: 0 50px;
+            margin-bottom: 50px;
+        }
+        
+        .blog-card {
+            margin-bottom: 30px;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        
+        .blog-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .blog-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .blog-content {
+            padding: 25px;
+            background: white;
+        }
+        
+        .blog-date {
+            color: var(--primary-color);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .blog-title {
+            color: var(--secondary-color);
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+        
+        .blog-excerpt {
+            margin-bottom: 20px;
+            color: #666;
+        }
+        
+        .read-more {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            border-bottom: 1px solid var(--primary-color);
+            padding-bottom: 3px;
+        }
+        
+        .read-more:hover {
+            color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        @media (max-width: 768px) {
+            .blog-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .blog-grid {
+                padding: 0 15px;
+            }
+            
+            .blog-card img {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+   <!-- Header Section -->
+<header class="header">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/Jaswant_old_logo.png" alt="Jaswant Sweets" height="60">
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-toggle="dropdown">
+                            Products
+                        </a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="sweets.html">Sweets</a>
+                            <a class="dropdown-item" href="snacks.html">Snacks</a>
+                            <a class="dropdown-item" href="namkeen.html">Namkeen</a>
+                            <a class="dropdown-item" href="diwali-faral.html">Diwali Faral</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about-us.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gift.html">Corporate Gifting</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="news.html">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-us.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+</header>
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Jaswant Sweets Blogs</h1>
+            <p class="lead">Discover the rich tradition of Kolhapur's sweets and our family recipes</p>
+        </div>
+    </section>
+
+    <!-- Blog Grid Section -->
+    <section class="blog-grid">
+        <div class="container">
+            <div class="row">
+              <!-- Blog 1 -->
+<div class="col-lg-4 col-md-6">
+  <div class="blog-card">
+    <img src="img/blog/gulab_jamun.jpg" alt="Gulab Jamun">
+    <div class="blog-content">
+          <p class="blog-date">April 21, 2025</p>
+          <h3 class="blog-title">Discover the Secret Behind Jaswant Sweets' Perfect Gulab Jamun</h3>
+          <p class="blog-excerpt">Jaswant Sweets’ Gulab Jamun stands out in Kolhapur for its unmatched texture and flavor. Learn about the traditional recipe and the special ingredients that make our Gulab Jamun irresistible.</p>
+          <a href="gulab-jamun-blog.html" class="read-more">Read More</a>
+      </div>
+  </div>
+</div>
+
+                
+                <!-- Blog 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-card">
+                      <img src="img/blog/modak.jpg" alt="Modak">
+                      <div class="blog-content">
+                            <p class="blog-date">August 25, 2024</p>
+                            <h3 class="blog-title">Celebrate Ganesh Chaturthi with Jaswant Sweets' Divine Modak</h3>
+                            <p class="blog-excerpt">Discover our authentic Ukadiche Modak, Lord Ganesha's favorite sweet, made with traditional recipes passed down through generations in our family.</p>
+                            <a href="modak-blog.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+               <!-- Blog 3 -->
+<div class="col-lg-4 col-md-6">
+  <div class="blog-card">
+      <img src="img/blog/kaju_katli.jpg" alt="Kaju Katli">
+      <div class="blog-content">
+          <p class="blog-date">October 10, 2024</p>
+          <h3 class="blog-title">What Makes Jaswant Sweets' Kaju Katli Unique?</h3>
+          <p class="blog-excerpt">Our minimalist sugar approach ensures a healthier treat, allowing the natural sweetness of cashews to shine. Every piece is meticulously crafted to maintain unmatched consistency in taste, texture, and quality, delivering the perfect balance of smoothness and richness with every bite.</p>
+          <a href="kaju-katli-blog.html" class="read-more">Read More</a>
+      </div>
+  </div>
+</div>
+
+                
+                <!-- Blog 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-card">
+                      <img src="img/blog/sugar_free.jpg" alt="Sugar Free Sweets"> <div class="blog-content">
+                            <p class="blog-date">April 5, 2025</p>
+                            <h3 class="blog-title">Healthy Mithai? Yes! Jaswant Sweets' Sugar-Free Collection</h3>
+                            <p class="blog-excerpt">Explore our range of diabetic-friendly sweets made with natural sweeteners that let you indulge without guilt. Perfect for health-conscious sweet lovers.</p>
+                            <a href="sugar-free-blog.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Bakery Items">
+                        <div class="blog-content">
+                            <p class="blog-date">December 15, 2024</p>
+                            <h3 class="blog-title">Jaswant Sweets' Bakery Delights – Fresh, Crispy & Irresistible!</h3>
+                            <p class="blog-excerpt">Beyond mithai, discover our crunchy bakery items that pair perfectly with your morning chai or evening coffee. Learn what makes our Khari Biscuit and Nankhatai special.</p>
+                            <a href="bakery-blog.html" class="read-more">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 12 -->
+<div class="col-lg-4 col-md-6">
+    <div class="blog-card">
+        <img src="img/blog/traditional.avif" alt="Family Recipes">
+        <div class="blog-content">
+            <p class="blog-date">May 18, 2024</p>
+            <h3 class="blog-title">Preserving Tradition: The Jaswant Family Recipes</h3>
+            <p class="blog-excerpt">A glimpse into our family's secret recipes that have been carefully preserved and passed down through generations, maintaining the authentic taste of Kolhapur's sweets.</p>
+            <a href="family-recipes-blog.html" class="read-more">Read More</a>
+        </div>
+    </div>
+</div>
+<!-- Blog: Sweets Legacy -->
+<div class="col-lg-4 col-md-6">
+    <div class="blog-card">
+        <img src="img/blog/sweet-legacy1.jpg" alt="Kolhapur Sweets Legacy">
+        <div class="blog-content">
+            <p class="blog-date">April 22, 2025</p>
+            <h3 class="blog-title">Jaswant Sweets: A Sweet Chapter in Kolhapur’s Legacy</h3>
+            <p class="blog-excerpt">Discover how Jaswant Sweets has become a household name by carrying forward Kolhapur’s iconic mithai heritage with unmatched quality, tradition, and taste.</p>
+            <a href="kolhapur-legacy-blog.html" class="read-more">Read More</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- Blog: Gift & Snack Boxes -->
+<div class="col-lg-4 col-md-6">
+    <div class="blog-card">
+        <img src="img/blog/gift-box.jpg" alt="Gift and Snack Boxes">
+        <div class="blog-content">
+            <p class="blog-date">April 22, 2025</p>
+            <h3 class="blog-title">Celebrations Made Sweeter: Jaswant’s Gift & Snack Boxes</h3>
+            <p class="blog-excerpt">Perfect for every occasion, Jaswant Sweets' beautifully curated gift and snack boxes bring together tradition, taste, and thoughtful packaging in one delightful bundle.</p>
+            <a href="gift-snack-box-blog.html" class="read-more">Read More</a>
+        </div>
+    </div>
+</div>
+
+                
+              <!-- Blog 6 -->
+<div class="col-lg-4 col-md-6">
+  <div class="blog-card">
+    <img src="img/blog/diwali_faral.jpg" alt="Diwali Faral"> <div class="blog-content">
+      <div class="blog-content">
+          <p class="blog-date">January 20, 2024</p>
+          <h3 class="blog-title">Celebrate Diwali with Jaswant Sweets' Faral Collection</h3>
+          <p class="blog-excerpt">Delight in our handpicked selection of traditional Diwali Faral, including Chakli, Shankarpali, and Karanji, perfect for gifting or sharing with loved ones during the festival of lights.</p>
+          <a href="diwali-faral-blog.html" class="read-more">Read More</a>
+      </div>
+  </div>
+</div>
+
+
+
+
+</div>
+
+            </div>
+            <!-- Load More Button
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg">Load More Articles</button> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="ps-footer ps-footer--light" style="padding-bottom: 0;">
+      <div class="ps-footer__content">
+        <div class="container" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; text-align: center;">
+          <!-- Center Section -->
+          <div class="ps-footer__center" style="width: 100%;">
+            <div class="ps-site-info">
+              <a class="ps-logo" href="home.html">
+                <img src="logoJaswant.png" alt="" style="margin: 0 auto;">
+              </a>
+              <p style="margin-top: 10px;">Shop No. 32, Shahaji Law College Complex, Opp. Appa's Complex,Rajarampuri Main Road, Kolhapur.</p>
+            <p>Email: info@jaswantsweets.com</p>
+            <p>Phone: 0231-2529877</p>            </div>
+          </div>
+    
+      <!-- Bottom Social Icons -->
+      <div class="ps-footer__bottom" style="margin-top: 10px;">
+        <div class="container" style="text-align: center;">
+          <ul class="ps-list--social" style="display: inline-flex; gap: 10px; padding-left: 0; list-style: none;">
+            <li><a href="https://www.facebook.com/JaswantSweets/"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html"><i class="fa fa-google-plus"></i></a></li>
+            <li><a href="https://www.instagram.com/jaswantsweets?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/watch?v=LiPNIm00CJo"><i class="fa fa-youtube-play"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js"></script>
+    <script>
+        // Simple animation for blog cards
+        $(document).ready(function() {
+            $('.blog-card').each(function(i) {
+                $(this).delay(i * 200).animate({
+                    opacity: 1,
+                    top: 0
+                }, 400);
+            });
+        });
+    </script>
+</body>
+</html>

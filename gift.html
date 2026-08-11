@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Gift Boxes - Dry Fruits, Sweets, Corporate & Snack Boxes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="plugins/font-awesome/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="plugins/bootstrap4/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="plugins/owl-carousel/assets/owl.carousel.css" />
+    <link rel="stylesheet" href="plugins/slick/slick/slick.css" />
+    <link rel="stylesheet" href="plugins/lightGallery-master/dist/css/lightgallery.min.css" />
+    <link rel="stylesheet" href="plugins/jquery-bar-rating/dist/themes/fontawesome-stars.css" />
+    <link rel="stylesheet" href="plugins/jquery-ui/jquery-ui.min.css" />
+    <link rel="stylesheet" href="plugins/select2/dist/css/select2.min.css" />
+    <link rel="stylesheet" href="plugins/chikery-icon/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+        :root {
+            --primary: #d4af37;
+            --secondary: #333;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --accent: #a52a2a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-image {
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+
+        .product-content p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .product-price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #c19b2e;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 60px 0 40px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            display: inline-block;
+            padding: 0 20px;
+            background-color: #f5f5f5;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background-color: var(--primary);
+            z-index: 0;
+        }
+
+        /* Snack Box Section */
+        .snack-box {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            margin: 60px 0;
+        }
+
+        .snack-box .container {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: white;
+            padding: 60px 0;
+            margin: 60px 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--light);
+            padding: 60px 0;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .testimonial-text::before {
+            content: '"';
+            font-size: 3rem;
+            color: var(--primary);
+            opacity: 0.3;
+            position: absolute;
+            top: -20px;
+            left: -10px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* HEADER LAYOUT */
+        .header,
+        .header--default,
+        .header--mobile {
+            box-sizing: border-box;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header--default {
+            background: #f9f2ea;
+            box-shadow: 0 2px 8px rgba(70, 50, 20, .06);
+            position: relative;
+        }
+
+        .header__center {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 70px;
+            padding: 0 32px;
+            background: inherit;
+            gap: 0;
+        }
+
+        /* Nav: Left and Right */
+        .header__navigation.left,
+        .header__navigation.right {
+            display: flex;
+            flex: 1 1 0%;
+        }
+
+        .header__navigation.left {
+            justify-content: flex-start;
+        }
+
+        .header__navigation.right {
+            justify-content: flex-end;
+        }
+
+        /* MENU ITEMS */
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            height: 70px;
+        }
+
+        .menu li {
+            position: relative;
+            display: flex;
+            align-items: center;
+            height: 70px;
+            /* Consistent item height */
+        }
+
+        .menu a {
+            display: flex;
+            align-items: center;
+            color: #41260e;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+            height: 70px;
+            padding: 0 18px;
+            border-radius: 8px;
+            transition: background 0.14s, color 0.14s;
+            box-sizing: border-box;
+        }
+
+
+
+        /* SUBMENU DROPDOWN */
+        .menu .sub-menu {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 70px;
+            min-width: 180px;
+            background: #e6d6c5;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(80, 45, 0, 0.09);
+            padding: 2px 0;
+            z-index: 10;
+        }
+
+        .menu li.menu-item-has-children:hover .sub-menu,
+        .menu li.menu-item-has-children:focus-within .sub-menu {
+            display: block;
+        }
+
+        .menu .sub-menu li {
+            height: auto;
+        }
+
+        .menu .sub-menu li a {
+            color: #41260e;
+            padding: 2px 12px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 400;
+            height: 38px;
+            transition: background 0.13s, color 0.13s;
+        }
+
+        .menu .sub-menu li a:hover {
+            background: #ffe7c4;
+            color: #d05e19;
+        }
+
+        /* LOGO CENTERED WITH RESPONSIVE SPACE */
+        .header__logo {
+            flex: 0 0 auto;
+            margin: 0 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header__logo img {
+            height: 46px;
+            display: block;
+        }
+
+        /* Remove list markers everywhere */
+        ul,
+        li {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* =========== Responsive =========== */
+        @media (max-width: 991px) {
+            .header__center {
+                max-width: 100%;
+                padding: 0 12px;
+                height: 56px;
+            }
+
+            .header--default {
+                display: none;
+            }
+
+            .header--mobile {
+                display: block;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header__center {
+                padding: 0 8px;
+            }
+
+            .header__logo {
+                margin: 0 12px;
+            }
+
+            .menu {
+                gap: 12px;
+            }
+
+            .menu a {
+                font-size: 15px;
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- YOUR HEADER (Desktop + Mobile) -->
+    <header class="header header--default" data-sticky="true">
+        <div class="header__center">
+            <nav class="header__navigation left">
+                <ul class="menu">
+                    <li class="current-menu-item menu-item-has-children"><a href="home.html">Home</a></li>
+                    <li class="menu-item-has-children"><a href="sweets.html">Products</a>
+                        <ul class="sub-menu">
+                            <li><a href="sweets.html">Sweets</a></li>
+                            <li><a href="namkeen.html">Namkeen</a></li>
+                            <li><a href="snacks.html">Snacks</a></li>
+                            <li><a href="diwali-faral.html">Diwali Faral</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about-us.html">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="header__logo"><a class="ps-logo" href="home.html"><img src="img/Jaswant_old_logo.png"
+                        alt=""></a></div>
+            <nav class="header__navigation right">
+                <ul class="menu">
+                    <li><a href="gift.html">Corporate Gifting</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <header class="header header--mobile" data-sticky="false">
+        <div class="header__content">
+            <div class="header__left">
+                <a class="ps-toggle--sidebar" href="#navigation-mobile"><i class="fa fa-bars"></i></a>
+            </div>
+            <div class="header__center">
+                <a class="ps-logo" href="#"><img src="img/Jaswant_old_logo.png" alt=""></a>
+            </div>
+            <div class="header__right">
+                <div class="header__actions"><a href="#"></a></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="ps-panel--sidebar" id="navigation-mobile">
+        <div class="ps-panel__header" style="position: relative;">
+            <h3>Menu</h3>
+            <a class="ps-toggle--sidebar" href="#navigation-mobile"
+                style="position: absolute; right: 15px; top: 10px; font-size: 28px; text-decoration: none;">&times;</a>
+        </div>
+        <div class="ps-panel__content">
+            <ul class="menu--mobile">
+                <li><a href="home.html">Home</a></li>
+                <li class="menu-item-has-children"><a href="sweets.html">Products</a>
+                    <ul class="sub-menu">
+                        <li><a href="sweets.html">Sweets</a></li>
+                        <li><a href="namkeen.html">Namkeen</a></li>
+                        <li><a href="snacks.html">Snacks</a></li>
+                        <li><a href="diwali-faral.html">Diwali Faral</a></li>
+                    </ul>
+                </li>
+                <li><a href="about-us.html">About</a></li>
+                <li><a href="gift.html">Corporate Gifting</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact-us.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MOVED ORIGINAL HEADER HERE -->
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <section>
+
+        <div class="containerx">
+            <center>
+                <h1 style="font-size: 3.5rem; margin-bottom: 20px; text-shadow: 2px 2px 5px rgba(0,0,0,0.5);">Premium
+                    Gift
+                    Boxes</h1>
+
+                <p style="font-size: 1.9rem; max-width: 800px; margin: 0 auto;">Delight your loved ones with our
+                    exquisite
+                    collection of gift boxes - perfect for every occasion. Handcrafted with love and filled with premium
+                    quality products.</p>
+            </center>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Gift Collections</h2>
+        </div>
+
+        <div class="product-grid">
+            <!-- Dry Fruit Box -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/product/dryfruitbox.jpg" alt="Dry Fruit Gift Box">
+                </div>
+                <div class="product-content">
+                    <h3>Dry Fruit Gift Box</h3>
+                    <p>A luxurious assortment of premium dry fruits including almonds, cashews, walnuts, pistachios, and
+                        more. Perfect for health-conscious loved ones.</p>
+
+                </div>
+            </div>
+
+            <!-- Corporate Gifting -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                        alt="Corporate Gift Box">
+                </div>
+                <div class="product-content">
+                    <h3>Corporate Gift Box</h3>
+                    <p>Impress your clients and employees with our premium corporate gift boxes. Customizable with your
+                        logo and message for a professional touch.</p>
+
+                </div>
+            </div>
+
+            <!-- Sweet Box -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/blog/sweet-box.jpg" alt="Sweet Gift Box">
+                </div>
+                <div class="product-content">
+                    <h3>Sweet Gift Box</h3>
+                    <p>Traditional and fusion sweets beautifully packed in elegant boxes. Choose from our wide variety
+                        of regional specialties and modern creations.</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Snack Box Section -->
+    <section class="snack-box">
+        <div class="container">
+            <p style="font-size:xx-large;color: yellow;">Snacks Box</p>
+            <p style="color: white; font-size: large;">The common problem suffered by all of us in the evening is the
+                ever increasing growl of our tummies. But worst of all, it is the answer to it - what food to eat?</p>
+            <p style="color: white; font-size: large;">Due to the ever increasing demand for healthy, nutritious food,
+                people have started turning to fruits and green leafy vegetables for their diet. But hello! There are
+                people like you and me, who just do not care about calories and what we want is tasty, mouthwatering,
+                yummy food!</p>
+            <p style="color: white; font-size: large;">We honestly understand the cravings of your taste buds, and
+                hence, just to pamper them, we have come up with the service of a snacks box that includes snacks of
+                your choice. All you need to do is to select from a variety of options, and let us know your
+                preferences. Your snack box will be customized on the basis of your requirements!</p>
+            <p style="color: white; font-size: large;">Drop in an order with us and unravel the secrets to splendid
+                food. For us, customer is the king and we rightly value his choices. We understand the importance and
+                the value of luscious, appetizing and delectable food in your diet. Come to us, and we promise to you
+                quality food, as well as hospitable service.</p>
+            <img src="img/blog/snack-box.jpg" alt="Snack Gift Box"
+                style="width: 300px; height: 200px; object-fit: cover;">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Our Gift Boxes?</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>We source only the finest ingredients and materials to ensure your gift makes a lasting
+                        impression.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Customizable</h3>
+                    <p>Personalize your gift box with custom messages, logos, or by selecting your preferred items.</p>
+                </div>
+
+
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Thoughtful Packaging</h3>
+                    <p>Each box is carefully designed and packed to create an unforgettable unboxing experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        The corporate gift boxes were a huge hit with our clients! The premium packaging and quality
+                        products made us look really good.
+                    </div>
+                    <div class="testimonial-author">- Rakhi Mehta</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Ordered the dry fruit box for Diwali gifts. The presentation was exquisite and the fruits were
+                        so fresh. Will definitely order again!
+                    </div>
+                    <div class="testimonial-author">- Priya Sharma</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Our office snacks subscription has been a game changer. The variety and quality are excellent,
+                        and our team looks forward to it every week.
+                    </div>
+                    <div class="testimonial-author">- Anil Gupta, HR Manager</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="ps-footer ps-footer--light" style="padding-bottom: 0;">
+        <div class="ps-footer__content">
+            <div class="container"
+                style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; text-align: center;">
+                <!-- Center Section -->
+                <div class="ps-footer__center" style="width: 100%;">
+                    <div class="ps-site-info">
+                        <a class="ps-logo" href="home.html">
+                            <img src="logoJaswant.png" alt="" style="margin: 0 auto;">
+                        </a>
+                        <p style="margin-top: 10px;">Shop No. 32, Shahaji Law College Complex, Opp. Appa's
+                            Complex,Rajarampuri Main Road, Kolhapur.</p>
+                        <p>Email: info@jaswantsweets.com</p>
+                        <p>Phone: 0231-2529877</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Social Icons -->
+                <div class="ps-footer__bottom" style="margin-top: 10px;">
+                    <div class="container" style="text-align: center;">
+                        <ul class="ps-list--social"
+                            style="display: inline-flex; gap: 10px; padding-left: 0; list-style: none;">
+                            <li><a href="https://www.facebook.com/JaswantSweets/"><i class="fa fa-facebook"></i></a>
+                            </li>
+                            <li><a
+                                    href="https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html"><i
+                                        class="fa fa-google-plus"></i></a></li>
+                            <li><a
+                                    href="https://www.instagram.com/jaswantsweets?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i
+                                        class="fa fa-instagram"></i></a></li>
+                            <li><a href="https://www.youtube.com/watch?v=LiPNIm00CJo"><i
+                                        class="fa fa-youtube-play"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+    </footer>
+    <!-- Plugins-->
+    <script src="plugins/jquery-1.12.4.min.js"></script>
+    <script src="plugins/owl-carousel/owl.carousel.min.js"></script>
+    <script src="plugins/bootstrap4/js/bootstrap.min.js"></script>
+    <script src="plugins/imagesloaded.pkgd.js"></script>
+    <script src="plugins/masonry.pkgd.min.js"></script>
+    <script src="plugins/isotope.pkgd.min.js"></script>
+    <script src="plugins/jquery.matchHeight-min.js"></script>
+    <script src="plugins/slick/slick/slick.min.js"></script>
+    <script src="plugins/jquery-bar-rating/dist/jquery.barrating.min.js"></script>
+    <script src="plugins/slick-animation.min.js"></script>
+    <script src="plugins/lightGallery-master/dist/js/lightgallery-all.min.js"></script>
+    <script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+    <script src="plugins/sticky-sidebar/dist/sticky-sidebar.min.js"></script>
+    <script src="plugins/jquery.slimscroll.min.js"></script>
+    <script src="plugins/select2/dist/js/select2.full.min.js"></script>
+    <script src="plugins/gmap3.min.js"></script>
+    <!-- Custom scripts-->
+    <script src="js/main.js"></script>
+    <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDxflHHc5FlDVI-J71pO7hM1QJNW1dRp4U&amp;region=GB"></script>
+
+    <!-- Call to Action
+    <section style="background-color: var(--primary); padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 20px;">Ready to Impress?</h2>
+            <p style="color: white; font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Whether it's for corporate gifting, festive celebrations, or just to satisfy those snack cravings, we've got you covered with our premium collections.
+            </p>
+            <a href="#" class="btn" style="background-color: white; color: var(--primary);">Contact Us Today</a>
+        </div>
+    </section> -->
+
+</body>
+
+</html>

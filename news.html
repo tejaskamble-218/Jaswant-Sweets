@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Videos - Jaswant Sweets</title>
+    <link
+        href="https://fonts.googleapis.com/css?family=Cormorant+Garamond:300i,400,400i,500,500i,600,600i,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <!-- homepage-231:54-->
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="author" content="">
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <title>Jaswant Sweets</title>
+    <link
+        href="https://fonts.googleapis.com/css?family=Cormorant+Garamond:300i,400,400i,500,500i,600,600i,700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="plugins/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="plugins/bootstrap4/css/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/owl-carousel/assets/owl.carousel.css">
+    <link rel="stylesheet" href="plugins/slick/slick/slick.css">
+    <link rel="stylesheet" href="plugins/lightGallery-master/dist/css/lightgallery.min.css">
+    <link rel="stylesheet" href="plugins/jquery-bar-rating/dist/themes/fontawesome-stars.css">
+    <link rel="stylesheet" href="plugins/jquery-ui/jquery-ui.min.css">
+    <link rel="stylesheet" href="plugins/select2/dist/css/select2.min.css">
+    <link rel="stylesheet" href="plugins/chikery-icon/style.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --primary-color: #d4af37;
+            --secondary-color: #8b0000;
+            --text-color: #333;
+            --light-bg: #f9f5f0;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-color);
+            background-color: #fff;
+            line-height: 1.8;
+        }
+
+        .news-section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background: var(--primary-color);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .news-card {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 60px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .news-img-container {
+            flex: 0 0 45%;
+            max-width: 45%;
+        }
+
+        .news-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .news-content {
+            flex: 0 0 55%;
+            max-width: 55%;
+            padding: 30px;
+        }
+
+        .news-date {
+            color: var(--primary-color);
+            font-weight: 500;
+            margin-bottom: 10px;
+            display: block;
+            font-style: italic;
+        }
+
+        .news-title {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+
+        .news-text {
+            margin-bottom: 20px;
+        }
+
+        .news-btn {
+            display: inline-block;
+            padding: 8px 25px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: 1px solid var(--primary-color);
+        }
+
+        .news-btn:hover {
+            background: transparent;
+            color: var(--primary-color);
+        }
+
+        .video-section {
+            padding: 40px 0;
+            background-color: var(--light-bg);
+        }
+
+        .video-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+
+        .video-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .video-card {
+            flex: 0 0 calc(33.333% - 20px);
+            max-width: calc(33.333% - 20px);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        @media (max-width: 992px) {
+
+            .news-img-container,
+            .news-content {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+
+            .video-card {
+                flex: 0 0 calc(50% - 15px);
+                max-width: calc(50% - 15px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .video-card {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+
+            .news-content {
+                padding: 20px;
+            }
+        }
+
+        /* HEADER LAYOUT */
+        .header,
+        .header--default,
+        .header--mobile {
+            box-sizing: border-box;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header--default {
+            background: #f9f2ea;
+            box-shadow: 0 2px 8px rgba(70, 50, 20, .06);
+            position: relative;
+        }
+
+        .header__center {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 70px;
+            padding: 0 32px;
+            background: inherit;
+            gap: 0;
+        }
+
+        /* Nav: Left and Right */
+        .header__navigation.left,
+        .header__navigation.right {
+            display: flex;
+            flex: 1 1 0%;
+        }
+
+        .header__navigation.left {
+            justify-content: flex-start;
+        }
+
+        .header__navigation.right {
+            justify-content: flex-end;
+        }
+
+        /* MENU ITEMS */
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            height: 70px;
+        }
+
+        .menu li {
+            position: relative;
+            display: flex;
+            align-items: center;
+            height: 70px;
+            /* Consistent item height */
+        }
+
+        .menu a {
+            display: flex;
+            align-items: center;
+            color: #41260e;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+            height: 70px;
+            padding: 0 18px;
+            border-radius: 8px;
+            transition: background 0.14s, color 0.14s;
+            box-sizing: border-box;
+        }
+
+
+
+        /* SUBMENU DROPDOWN */
+        .menu .sub-menu {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 70px;
+            min-width: 180px;
+            background: #e6d6c5;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(80, 45, 0, 0.09);
+            padding: 2px 0;
+            z-index: 10;
+        }
+
+        .menu li.menu-item-has-children:hover .sub-menu,
+        .menu li.menu-item-has-children:focus-within .sub-menu {
+            display: block;
+        }
+
+        .menu .sub-menu li {
+            height: auto;
+        }
+
+        .menu .sub-menu li a {
+            color: #41260e;
+            padding: 2px 12px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 400;
+            height: 38px;
+            transition: background 0.13s, color 0.13s;
+        }
+
+        .menu .sub-menu li a:hover {
+            background: #ffe7c4;
+            color: #d05e19;
+        }
+
+        /* LOGO CENTERED WITH RESPONSIVE SPACE */
+        .header__logo {
+            flex: 0 0 auto;
+            margin: 0 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header__logo img {
+            height: 46px;
+            display: block;
+        }
+
+        /* Remove list markers everywhere */
+        ul,
+        li {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* =========== Responsive =========== */
+        @media (max-width: 991px) {
+            .header__center {
+                max-width: 100%;
+                padding: 0 12px;
+                height: 56px;
+            }
+
+            .header--default {
+                display: none;
+            }
+
+            .header--mobile {
+                display: block;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header__center {
+                padding: 0 8px;
+            }
+
+            .header__logo {
+                margin: 0 12px;
+            }
+
+            .menu {
+                gap: 12px;
+            }
+
+            .menu a {
+                font-size: 15px;
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header header--default" data-sticky="true">
+
+        <div class="header__center">
+            <nav class="header__navigation left">
+                <ul class="menu">
+                    <li class="current-menu-item menu-item-has-children"><a href="home.html">Home</a><span
+                            class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+                    </li>
+                    <li class="menu-item-has-children"><a href="sweets.html">Products</a><span class="sub-toggle"><i
+                                class="fa fa-angle-down"></i></span>
+                        <ul class="sub-menu">
+                            <li><a href="sweets.html">Sweets</a></li>
+                            <li><a href="namkeen.html">Namkeen</a></li>
+                            <li><a href="snacks.html">Snacks</a></li>
+                            <li><a href="diwali-faral.html">Diwali Faral</a></li>
+
+                        </ul>
+                    </li>
+                    <li><a href="about-us.html">About Us</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header__logo"><a class="ps-logo" href="home.html"><img src="img/Jaswant_old_logo.png"
+                        alt=""></a></div>
+            <nav class="header__navigation right">
+                <ul class="menu">
+                    <li class="current-menu-item menu-item-has-children"><a href="gift.html">Corporate Gifting</a><span
+                            class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+
+                    <li class="current-menu-item menu-item-has-children"><a href="news.html">News</a><span
+                            class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+
+                    </li>
+                    <li><a href="contact-us.html">Contact Us</a>
+                    </li>
+                </ul>
+            </nav>
+
+    </header>
+    <header class="header header--mobile" data-sticky="false">
+        <div class="header__content">
+            <div class="header__left">
+                <a class="ps-toggle--sidebar" href="#navigation-mobile"><i class="fa fa-bars"></i></a>
+            </div>
+            <div class="header__center">
+                <a class="ps-logo" href="#"><img src="img/Jaswant_old_logo.png" alt=""></a>
+            </div>
+            <div class="header__right">
+                <div class="header__actions"><a href="#"></a></div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <div class="ps-panel--sidebar" id="navigation-mobile">
+        <div class="ps-panel__header" style="position: relative;">
+            <h3>Menu</h3>
+            <!-- Close button -->
+            <a class="ps-toggle--sidebar" href="#navigation-mobile"
+                style="position: absolute; right: 15px; top: 10px; font-size: 28px; text-decoration: none;">&times;</a>
+        </div>
+        <div class="ps-panel__content">
+            <ul class="menu--mobile">
+                <li class="current-menu-item menu-item-has-children"><a href="home.html">Home</a>
+                </li>
+                <li class="menu-item-has-children"><a href="sweets.html">Products</a><span class="sub-toggle"></span>
+                    <ul class="sub-menu">
+
+                        <li><a href="sweets.html">Sweets</a></li>
+                        <li><a href="namkeen.html">Namkeen</a></li>
+                        <li><a href="snacks.html">Snacks</a></li>
+                        <li><a href="diwali-faral.html">Diwali Faral</a></li>
+                    </ul>
+                </li>
+                <li><a href="about-us.html">About</a></li>
+                <li class="menu-item-has-children"><a href="gift.html">Corporate Gifting</a>
+                <li class="menu-item-has-children"><a href="news.html">News</a>
+
+                </li>
+                <li><a href="contact-us.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">Shop News & Events</h2>
+
+            <!-- News 1 -->
+            <div class="news-card">
+                <div class="news-img-container">
+                    <img src="images/counter image.jpg" alt="New Branch Opening"
+                        class="news-img">
+                </div>
+                <div class="news-content">
+                    <span class="news-date">Oct 10, 2023</span>
+                    <h3 class="news-title">New Branch Opening in Rajarampuri</h3>
+                    <p class="news-text">We're excited to announce our second location opening on November 15th! The new
+                        shop will feature a "Sweet Making Viewing Gallery" where you can watch our chefs prepare
+                        traditional sweets using century-old techniques.</p>
+                    <p><strong>Address:</strong> Shop No. 12, Patwardhan Complex, Rajarampuri, Kolhapur</p>
+                    <a href="https://www.facebook.com/JaswantSweets/photos/jaswant-sweets-rajarampuri-kolhapur/2173981386152671/"
+                        class="news-btn">
+                        View Details <i class="fas fa-chevron-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- News 2 -->
+            <div class="news-card">
+                <div class="news-img-container">
+                    <img src="https://5.imimg.com/data5/XX/IY/MY-2/selection_278-250x250.png" alt="Award Ceremony"
+                        class="news-img">
+                </div>
+                <div class="news-content">
+                    <span class="news-date">Sep 5, 2023</span>
+                    <h3 class="news-title">Best Traditional Sweet Shop 2023</h3>
+                    <p class="news-text">Jaswant Sweets wins Maharashtra's prestigious "Parampara Puraskar" for
+                        preserving authentic Kolhapuri sweet-making techniques in the modern age. This award recognizes
+                        our commitment to maintaining traditional recipes while ensuring consistent quality.</p>
+                    <a href="https://www.instagram.com/jaswantsweets/?hl=en" class="news-btn">
+                        See Award <i class="fas fa-trophy ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h3 class="video-title">Sweet Making Videos</h3>
+
+            <!-- First Row of Videos -->
+            <div class="video-container">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/uIZzVl-wAXM" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/mMan1aT3Yvk" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/3KhExA1zKzk" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second Row of Videos -->
+            <div class="video-container">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/q-Ox8SzUcfQ" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/4aW0t_9wTmA" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/LiPNIm00CJo" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="ps-footer ps-footer--light" style="padding-bottom: 0;">
+        <div class="ps-footer__content">
+            <div class="container"
+                style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; text-align: center;">
+                <!-- Center Section -->
+                <div class="ps-footer__center" style="width: 100%;">
+                    <div class="ps-site-info">
+                        <a class="ps-logo" href="home.html">
+                            <img src="logoJaswant.png" alt="" style="margin: 0 auto;">
+                        </a>
+                        <p style="margin-top: 10px;">Shop No. 32, Shahaji Law College Complex, Opp. Appa's
+                            Complex,Rajarampuri Main Road, Kolhapur.</p>
+                        <p>Email: info@jaswantsweets.com</p>
+                        <p>Phone: 0231-2529877</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Social Icons -->
+                <div class="ps-footer__bottom" style="margin-top: 10px;">
+                    <div class="container" style="text-align: center;">
+                        <ul class="ps-list--social"
+                            style="display: inline-flex; gap: 10px; padding-left: 0; list-style: none;">
+                            <li><a href="https://www.facebook.com/JaswantSweets/"><i class="fa fa-facebook"></i></a>
+                            </li>
+                            <li><a
+                                    href="https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html"><i
+                                        class="fa fa-google-plus"></i></a></li>
+                            <li><a
+                                    href="https://www.instagram.com/jaswantsweets?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i
+                                        class="fa fa-instagram"></i></a></li>
+                            <li><a href="https://www.youtube.com/watch?v=LiPNIm00CJo"><i
+                                        class="fa fa-youtube-play"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+    </footer>
+    <!-- Plugins-->
+    <script src="plugins/jquery-1.12.4.min.js"></script>
+    <script src="plugins/owl-carousel/owl.carousel.min.js"></script>
+    <script src="plugins/bootstrap4/js/bootstrap.min.js"></script>
+    <script src="plugins/imagesloaded.pkgd.js"></script>
+    <script src="plugins/masonry.pkgd.min.js"></script>
+    <script src="plugins/isotope.pkgd.min.js"></script>
+    <script src="plugins/jquery.matchHeight-min.js"></script>
+    <script src="plugins/slick/slick/slick.min.js"></script>
+    <script src="plugins/jquery-bar-rating/dist/jquery.barrating.min.js"></script>
+    <script src="plugins/slick-animation.min.js"></script>
+    <script src="plugins/lightGallery-master/dist/js/lightgallery-all.min.js"></script>
+    <script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+    <script src="plugins/sticky-sidebar/dist/sticky-sidebar.min.js"></script>
+    <script src="plugins/jquery.slimscroll.min.js"></script>
+    <script src="plugins/select2/dist/js/select2.full.min.js"></script>
+    <script src="plugins/gmap3.min.js"></script>
+    <!-- Custom scripts-->
+    <script src="js/main.js"></script>
+    <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDxflHHc5FlDVI-J71pO7hM1QJNW1dRp4U&amp;region=GB"></script>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

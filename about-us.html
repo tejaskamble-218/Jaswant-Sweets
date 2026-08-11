@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- homepage-231:54-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="author" content="">
+  <meta name="keywords" content="">
+  <meta name="description" content="">
+  <title>Chikery | HTML Template</title><link href="https://fonts.googleapis.com/css?family=Cormorant+Garamond:300i,400,400i,500,500i,600,600i,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="plugins/font-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="plugins/bootstrap4/css/bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/owl-carousel/assets/owl.carousel.css">
+  <link rel="stylesheet" href="plugins/slick/slick/slick.css">
+  <link rel="stylesheet" href="plugins/lightGallery-master/dist/css/lightgallery.min.css">
+  <link rel="stylesheet" href="plugins/jquery-bar-rating/dist/themes/fontawesome-stars.css">
+  <link rel="stylesheet" href="plugins/jquery-ui/jquery-ui.min.css">
+  <link rel="stylesheet" href="plugins/select2/dist/css/select2.min.css">
+  <link rel="stylesheet" href="plugins/chikery-icon/style.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+     /* HEADER LAYOUT */
+            .header,
+            .header--default,
+            .header--mobile {
+                box-sizing: border-box;
+                width: 100%;
+                z-index: 1000;
+            }
+
+            .header--default {
+                background: #f9f2ea;
+                box-shadow: 0 2px 8px rgba(70, 50, 20, .06);
+                position: relative;
+            }
+
+            .header__center {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                max-width: 1200px;
+                margin: 0 auto;
+                height: 70px;
+                padding: 0 32px;
+                background: inherit;
+                gap: 0;
+            }
+
+            /* Nav: Left and Right */
+            .header__navigation.left,
+            .header__navigation.right {
+                display: flex;
+                flex: 1 1 0%;
+            }
+
+            .header__navigation.left {
+                justify-content: flex-start;
+            }
+
+            .header__navigation.right {
+                justify-content: flex-end;
+            }
+
+            /* MENU ITEMS */
+            .menu {
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                height: 70px;
+            }
+
+            .menu li {
+                position: relative;
+                display: flex;
+                align-items: center;
+                height: 70px;
+                /* Consistent item height */
+            }
+
+            .menu a {
+                display: flex;
+                align-items: center;
+                color: #41260e;
+                font-size: 16px;
+                font-weight: 500;
+                text-decoration: none;
+                height: 70px;
+                padding: 0 18px;
+                border-radius: 8px;
+                transition: background 0.14s, color 0.14s;
+                box-sizing: border-box;
+            }
+
+           
+
+            /* SUBMENU DROPDOWN */
+            .menu .sub-menu {
+                display: none;
+                position: absolute;
+                left: 0;
+                top: 70px;
+                min-width: 180px;
+                background: #e6d6c5;
+                border-radius: 10px;
+                box-shadow: 0 4px 16px rgba(80, 45, 0, 0.09);
+                padding: 2px 0;
+                z-index: 10;
+            }
+
+            .menu li.menu-item-has-children:hover .sub-menu,
+            .menu li.menu-item-has-children:focus-within .sub-menu {
+                display: block;
+            }
+
+            .menu .sub-menu li {
+                height: auto;
+            }
+
+            .menu .sub-menu li a {
+                color: #41260e;
+                padding: 2px 12px;
+                border-radius: 5px;
+                font-size: 15px;
+                font-weight: 400;
+                height: 38px;
+                transition: background 0.13s, color 0.13s;
+            }
+
+            .menu .sub-menu li a:hover {
+                background: #ffe7c4;
+                color: #d05e19;
+            }
+
+            /* LOGO CENTERED WITH RESPONSIVE SPACE */
+            .header__logo {
+                flex: 0 0 auto;
+                margin: 0 38px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .header__logo img {
+                height: 46px;
+                display: block;
+            }
+
+            /* Remove list markers everywhere */
+            ul,
+            li {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            /* =========== Responsive =========== */
+            @media (max-width: 991px) {
+                .header__center {
+                    max-width: 100%;
+                    padding: 0 12px;
+                    height: 56px;
+                }
+
+                .header--default {
+                    display: none;
+                }
+
+                .header--mobile {
+                    display: block;
+                }
+            }
+
+            @media (max-width: 600px) {
+                .header__center {
+                    padding: 0 8px;
+                }
+
+                .header__logo {
+                    margin: 0 12px;
+                }
+
+                .menu {
+                    gap: 12px;
+                }
+
+                .menu a {
+                    font-size: 15px;
+                    padding: 0 10px;
+                }
+            }
+  </style>
+</head>
+<body>
+  <header class="header header--default" data-sticky="true">
+    
+        <div class="header__center">
+          <nav class="header__navigation left">
+            <ul class="menu">
+              <li class="current-menu-item menu-item-has-children"><a href="home.html">Home</a><span class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+              </li>
+              <li class="menu-item-has-children"><a href="sweets.html">Products</a><span class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+                <ul class="sub-menu">
+                  <li><a href="sweets.html">Sweets</a></li>
+                      <li><a href="namkeen.html">Namkeen</a></li>
+                      <li><a href="snacks.html">Snacks</a></li>
+                      <li><a href="diwali-faral.html">Diwali Faral</a></li>
+                  
+                </ul>
+              </li>
+              <li><a href="about-us.html">About Us</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__logo"><a class="ps-logo" href="home.html"><img src="img/Jaswant_old_logo.png" alt=""></a></div>
+          <nav class="header__navigation right">
+            <ul class="menu">
+              <li class="current-menu-item menu-item-has-children"><a href="gift.html">Corporate Gifting</a><span class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+               
+              <li class="current-menu-item menu-item-has-children"><a href="news.html">News</a><span class="sub-toggle"><i class="fa fa-angle-down"></i></span>
+                
+              </li>
+              <li><a href="contact-us.html">Contact Us</a>
+              </li>
+            </ul>
+          </nav>
+      
+      </header>
+      <header class="header header--mobile" data-sticky="false">
+        <div class="header__content">
+          <div class="header__left">
+            <a class="ps-toggle--sidebar" href="#navigation-mobile"><i class="fa fa-bars"></i></a>
+          </div>
+          <div class="header__center">
+            <a class="ps-logo" href="#"><img src="img/Jaswant_old_logo.png" alt=""></a>
+          </div>
+          <div class="header__right">
+            <div class="header__actions"><a href="#"></a></div>
+          </div>
+        </div>
+      </header>
+      
+      
+      
+      <div class="ps-panel--sidebar" id="navigation-mobile">
+        <div class="ps-panel__header" style="position: relative;">
+          <h3>Menu</h3>
+          <!-- Close button -->
+          <a class="ps-toggle--sidebar" href="#navigation-mobile" style="position: absolute; right: 15px; top: 10px; font-size: 28px; text-decoration: none;">&times;</a>
+        </div>
+        <div class="ps-panel__content">
+          <ul class="menu--mobile">
+            <li class="current-menu-item menu-item-has-children"><a href="home.html">Home</a>
+            </li>
+            <li class="menu-item-has-children"><a href="sweets.html">Products</a><span class="sub-toggle"></span>
+              <ul class="sub-menu">
+                
+                      <li><a href="sweets.html">Sweets</a></li>
+                      <li><a href="namkeen.html">Namkeen</a></li>
+                      <li><a href="snacks.html">Snacks</a></li>
+                      <li><a href="diwali-faral.html">Diwali Faral</a></li>
+              </ul>
+            </li>
+            <li><a href="about-us.html">About</a></li>
+            <li class="menu-item-has-children"><a href="gift.html">Corporate Gifting</a>
+            <li class="menu-item-has-children"><a href="news.html">News</a>
+              
+            </li>
+            <li><a href="contact-us.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    <!--include search-sidebar-->
+    <div class="ps-page--about">
+      <div class="ps-hero bg--cover" data-background="img/hero/shop-hero.png">
+        <div class="ps-hero__container">
+          <div class="ps-breadcrumb">
+            <ul class="breadcrumb">
+              <li><a href="index-2.html">Home</a></li>
+              <li>About Us</li>
+            </ul>
+          </div>
+          <h1 class="ps-hero__heading">About Us</h1>
+        </div>
+      </div>
+      <div class="ps-section ps-home-awards bg--cover" data-background="img/About_Award_Bg_image.jpeg">
+        <div class="container">
+          <div class="ps-section__header text-center">
+            <p>Sweets Shop</p>
+            <h3>Our Awards</h3>
+            <i class="chikery-tt3"></i>
+          </div>
+          <div class="ps-section__content row justify-content-center">
+            <div class="col-xl-6 col-lg-6 col-md-8 col-sm-10 col-12">
+              <div class="ps-block--award text-center">
+                <div class="ps-block__header">
+                  <img src="img/arch-of-excellence-awar-new-delhi-02.jpg" alt="" class="img-fluid" style="max-width: 100%; height: auto;">
+                  <h4 class="mt-3">
+                    Arch of Excellence Award by All India Achievers' Conference, New Delhi
+                  </h4>
+                </div>
+                <div class="ps-block__content">
+                  <p>
+                    As we work to deliver Performance with Purpose, we are proud that All India Achiever's Conference recognized our progress and achievements and honored us with a prestigious "Arch of Excellence" award.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      </div>
+      <div class="ps-section ps-home-about">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 ">
+              <div class="ps-section__header">
+                <p>WELCOME TO JASWANT SWEETS</p>
+                <h3>Our Leadership</h3><i class="chikery-tt1"></i>
+              </div>
+              <div class="ps-section__content">
+                <p>“ Shri Chunilal Chaudhari and Shri Inderal Chaudhari , Two brothers , laid the foundation of Jaswant Sweets in January 2004. A tiny outlet then has blossomed into sweetheart of town that serves delicacies of every taste through its present size of a large store or may we call it a Sweet Mall.
+
+                  Shri Chunilalll Came to Kilhapur in 2003 and started working for Panchavati Sweet mart. His urge to start own Sweet shop came into reality in 2004 when he and his younger brother Inderlall opend this tiny shop in Rajarampuri.
+                  
+                  Ever since it has evolved into a trusted brand for its variety of sweets complemented with quality and timely availability. The back end of the store, that is actual making of Sweets, Snacks & Nankeen, is managed by Shri Chunilal. He has a keen eye for quality – quantity, right from procurement of raw material to processing to packaging.
+                  
+                  The front end of the store is managed by Shri Inderlall who ensures smooth movement of serving and delivery to customers. His specialty being quick turnaround of ready to sell sweets to retain best quality from shelf to home of customer.”</p>
+                
+                
+              </div>
+            </div>
+            <div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 col-12 ">
+              <div class="ps-section__image"><img src="img/mr-chunnilal-choudhari.jpg" alt=""></div>
+              <br>
+              <div class="ps-section__image"><img src="img/mr-indarlal-choudhari.jpg" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <style>
+        @media (max-width: 768px) {
+          .ps-section__image {
+            display: none !important;
+          }
+
+          
+        }
+      </style>
+      
+      <div class="ps-section ps-home-best-services">
+        <div class="ps-section__left bg--cover" data-background="img/bg/home-1/home-best-services.jpg"></div>
+        <div class="ps-section__right">
+          <div class="ps-section__container">
+            <div class="ps-section__header">
+              <p>JASWANT SWEETS</p>
+              <h3>Best Services</h3><i class="chikery-tt3"></i>
+            </div>
+            <div class="ps-section__content">
+              <p>Jaswant is a popular spot in Rajarampuri, known for its delicious sweets, snacks, and namkeen. From morning to night, it serves fresh, flavorful treats that delight all ages. Starting as a dine-in place, it now offers takeaways and gift options, always ensuring variety, quality, and customer satisfaction.</p>
+              <ul>
+                <li>BEST QUALITY</li>
+                <li>CONSISTENCY IN TASTE</li>
+                <li>WIDE PRICE RANGE</li>
+                <li>BEST INGREDIENTS</li>
+                <li>BEST PACKAGING</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ps-section__image bg--cover" data-background="img/bg/home-1/home-best-services-2.jpg"></div>
+        </div>
+      </div>
+      
+    </div>
+    <footer class="ps-footer ps-footer--light" style="padding-bottom: 0;">
+      <div class="ps-footer__content">
+        <div class="container" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; text-align: center;">
+          <!-- Center Section -->
+          <div class="ps-footer__center" style="width: 100%;">
+            <div class="ps-site-info">
+              <a class="ps-logo" href="index-2.html">
+                <img src="img/Jaswant_old_logo.png" alt="" style="margin: 0 auto;">
+              </a>
+              <p style="margin-top: 10px;">Shop No. 32, Shahaji Law College Complex, Opp. Appa's Complex,Rajarampuri Main Road, Kolhapur.</p>
+            <p>Email: info@jaswantsweets.com</p>
+            <p>Phone: 0231-2529877</p>
+            </div>
+          </div>
+      <!-- Bottom Social Icons -->
+      <div class="ps-footer__bottom" style="margin-top: 10px;">
+        <div class="container" style="text-align: center;">
+          <ul class="ps-list--social" style="display: inline-flex; gap: 10px; padding-left: 0; list-style: none;">
+            <li><a href="https://www.facebook.com/JaswantSweets/"><i class="fa fa-facebook"></i></a></li>
+            <li><a href="https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html"><i class="fa fa-google-plus"></i></a></li>
+            <li><a href="https://www.instagram.com/jaswantsweets?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/watch?v=LiPNIm00CJo"><i class="fa fa-youtube-play"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    
+    <div id="back2top"><i class="pe-7s-angle-up"></i></div>
+    <div class="ps-site-overlay"></div>
+    <div id="loader-wrapper">
+      <div class="loader-section section-left"></div>
+      <div class="loader-section section-right"></div>
+    </div>
+    <div class="ps-search" id="site-search"><a class="ps-btn--close" href="#"></a>
+      <div class="ps-search__content">
+        <form class="ps-form--primary-search" action="#" method="post">
+          <input class="form-control" type="text" placeholder="Search for...">
+          <button><i class="fa fa-search"></i></button>
+        </form>
+      </div>
+    </div>
+    <!-- Plugins-->
+    <script src="plugins/jquery-1.12.4.min.js"></script>
+    <script src="plugins/owl-carousel/owl.carousel.min.js"></script>
+    <script src="plugins/bootstrap4/js/bootstrap.min.js"></script>
+    <script src="plugins/imagesloaded.pkgd.js"></script>
+    <script src="plugins/masonry.pkgd.min.js"></script>
+    <script src="plugins/isotope.pkgd.min.js"></script>
+    <script src="plugins/jquery.matchHeight-min.js"></script>
+    <script src="plugins/slick/slick/slick.min.js"></script>
+    <script src="plugins/jquery-bar-rating/dist/jquery.barrating.min.js"></script>
+    <script src="plugins/slick-animation.min.js"></script>
+    <script src="plugins/lightGallery-master/dist/js/lightgallery-all.min.js"></script>
+    <script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+    <script src="plugins/sticky-sidebar/dist/sticky-sidebar.min.js"></script>
+    <script src="plugins/jquery.slimscroll.min.js"></script>
+    <script src="plugins/select2/dist/js/select2.full.min.js"></script>
+    <script src="plugins/gmap3.min.js"></script>
+    <!-- Custom scripts-->
+    <script src="js/main.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDxflHHc5FlDVI-J71pO7hM1QJNW1dRp4U&amp;region=GB"></script>
+  </body>
+
+<!-- about-us31:30-->
+</html>
